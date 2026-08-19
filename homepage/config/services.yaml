@@ -1,0 +1,36 @@
+---
+# CatForge HomeLab
+
+- Infrastructure:
+    - Portainer:
+        href: http://192.168.178.108:9000
+        description: Docker Management
+        icon: portainer.png
+        server: my-docker
+        container: portainer
+
+    - Cockpit:
+        href: https://192.168.178.108:9090
+        description: Server Administration
+        icon: cockpit.png
+
+    - Homepage:
+        href: http://192.168.178.108:3000
+        description: CatForge Dashboard
+        icon: homepage.png
+        server: my-docker
+        container: homepage
+
+    - Cloudflare DDNS:
+        description: Dynamic DNS Updater
+        icon: cloudflare.png
+        server: my-docker
+        container: cloudflare-ddns
+
+- Gaming:
+    - TeamSpeak:
+        href: ts3server://ts.catforge.de
+        description: Voice Server
+        icon: teamspeak.png
+        server: my-docker
+        container: teamspeak

@@ -1,0 +1,55 @@
+# ==========================
+# CatForge HomeLab
+# Secrets & private data
+# ==========================
+
+# Environment files / secrets
+.env
+.env.*
+*.env
+secrets/
+secret/
+tokens/
+token
+*.token
+
+# Keys & certificates
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Password / credential files
+credentials*
+password*
+passwd*
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# Logs
+*.log
+logs/
+
+# Databases / runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# CatForge specific private files
+cloudflare-ddns/token
+teamspeak/data/

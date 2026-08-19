@@ -1,0 +1,15 @@
+---
+title: CatForge
+description: HomeLab Control Center
+
+theme: dark
+color: slate
+
+layout:
+  Infrastructure:
+    style: row
+    columns: 4
+
+  Gaming:
+    style: row
+    columns: 2
